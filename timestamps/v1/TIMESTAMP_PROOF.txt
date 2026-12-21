@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-21 12:35:20 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 48b2fdb964044c9fa2d3b2d0d3871755ace1bae5f268434a2c791c18caf1188c
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-21 12:35:14 UTC (signed by DigiCert, serial 0xD89C6D88836945BAF8707127890EA7C2; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-21 12:35 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981060 at 2026-12-21 12:49:00 UTC (block hash 000000000000000000019564838255ae372a00476ebf2b1872f7915a8f8e10ff; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 48b2fdb964044c9fa2d3b2d0d3871755ace1bae5f268434a2c791c18caf1188c) at 2026-12-21 12:35:14 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): 3d_navier_stokes_no_feller_selection_v1.pdf.tsr certifies 3d_navier_stokes_no_feller_selection_v1.pdf (SHA-256 08fd5afb4db013c030ae9a7d1aafde6928e811e888b6381be6747babbcef362d) at 2026-12-21 12:35:14 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 48b2fdb964044c9fa2d3b2d0d3871755ace1bae5f268434a2c791c18caf1188c) — Pending Bitcoin confirmation — submitted 2026-12-21 12:35 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): 3d_navier_stokes_no_feller_selection_v1.pdf.ots certifies 3d_navier_stokes_no_feller_selection_v1.pdf (SHA-256 08fd5afb4db013c030ae9a7d1aafde6928e811e888b6381be6747babbcef362d) — Pending Bitcoin confirmation — submitted 2026-12-21 12:35 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 48b2fdb964044c9fa2d3b2d0d3871755ace1bae5f268434a2c791c18caf1188c) — Confirmed in Bitcoin block #981060 at 2026-12-21 12:49:00 UTC (block 000000000000000000019564838255ae372a00476ebf2b1872f7915a8f8e10ff).
+- OpenTimestamps (.ots): 3d_navier_stokes_no_feller_selection_v1.pdf.ots certifies 3d_navier_stokes_no_feller_selection_v1.pdf (SHA-256 08fd5afb4db013c030ae9a7d1aafde6928e811e888b6381be6747babbcef362d) — Confirmed in Bitcoin block #981060 at 2026-12-21 12:49:00 UTC (block 000000000000000000019564838255ae372a00476ebf2b1872f7915a8f8e10ff).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------
