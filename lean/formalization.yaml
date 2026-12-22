@@ -1,0 +1,162 @@
+version: v0.4
+project:
+  name: >-
+    Discontinuity of every selection of solutions of the 3D stochastic Navier-Stokes equations below H^(1/2)
+  description: >-
+    Four compared theorems on the incompressible Navier-Stokes equations with noise G(u) dW on R^3
+    and on the torus, where G is any globally Lipschitz map from H to the Hilbert-Schmidt operators,
+    zero noise included. For every 0 <= s < 1/2 they state the following. (1) There is a prevalent
+    set of data in H^s, independent of G, such that from each of its points there is a continuum of
+    global suitable solutions whose laws are pairwise mutually singular on every initial interval.
+    At each of its points two sequences of smooth data converge to the point in H^s while the means
+    of one bounded continuous function at every small fixed positive time differ by at least 1/2,
+    for every choice of suitable solutions, so no selection is Feller there. (2) On a dense set the
+    same discontinuity holds for all weak solutions with the expected energy inequality at bounded
+    stopping times. (3) On a dense set it holds for Romito's heat-subtracted solutions with
+    additive noise on the mean-zero torus. (4) Global suitable solutions exist for every datum in
+    H. Theorems (1) to (3) have results of the preprint of Buckmaster, Coiculescu and Li on the
+    unforced equation as hypotheses: the vortex train, its lift, the linear estimates and a
+    growing mode. The continuation of their background to every larger lifting radius is proved.
+    Theorem (4) has no outside result as a hypothesis, and the existence of Brownian motion is
+    proved in the library.
+  authors: [Dave Goel]
+  license: Apache-2.0
+  responsible_maintainers: [Dave Goel]
+classification:
+  arxiv: [math.AP, math.PR]
+  msc2020: [76D05, 60H15, 35Q30, 35R60]
+sources:
+- title: "3D Navier-Stokes Breaks Every Continuous Forecast Below Its Critical Threshold, Even With Noise"
+  authors: [Dave Goel]
+  id: "10.5281/zenodo.25487977"
+  type: paper
+  location: https://doi.org/10.5281/zenodo.25487977
+  relationship: formalizes
+  note: >-
+    Preprint, December 21, 2026. The formalization follows version 1
+    (doi:10.5281/zenodo.25487978). It covers the four assertions of Theorem 1.1, Propositions 2.1,
+    3.1 and 6.1, and the existence of suitable solutions in Proposition 4.2.
+- title: "Non-uniqueness of Leray-Hopf solutions to the unforced three-dimensional Navier-Stokes equations"
+  authors: [Tristan Buckmaster, Matei P. Coiculescu, Chen Li]
+  id: "Hexagon 2611.00143v1"
+  type: paper
+  location: https://hexagonmath.org/2611.00143v1
+  relationship: other
+  note: >-
+    Preprint, November 2026. Sections 3, 5, 6, 7 and 18 give the hypotheses Train, TrainPressure,
+    RawLift, FreeResponse, FreeEquation, FlatInverse and GrowingMode. AUDIT_NOTES.md lists the
+    fields that the preprint does not display in exactly this form.
+- title: "Critical strong Feller regularity for Markov solutions to the Navier-Stokes equations"
+  authors: [Marco Romito]
+  id: "arXiv:1003.4623"
+  type: paper
+  location: https://arxiv.org/abs/1003.4623
+  relationship: background
+  note: >-
+    J. Math. Anal. Appl. 384 (2011), 115-129. Definitions 2.1 and 2.2 are the class of
+    heat-subtracted solutions.
+- title: "Prevalence: a translation-invariant \"almost every\" on infinite-dimensional spaces"
+  authors: [Brian R. Hunt, Tim Sauer, James A. Yorke]
+  id: "10.1090/S0273-0979-1992-00328-2"
+  type: paper
+  location: https://doi.org/10.1090/S0273-0979-1992-00328-2
+  relationship: background
+  note: >-
+    Bull. Amer. Math. Soc. 27 (1992), 217-238. The definition of a prevalent set.
+related_formalizations:
+- title: "Unforced 3D Navier-Stokes Splits Almost Every Finite-Energy Flow Into Infinitely Many Solutions"
+  authors: [Dave Goel]
+  id: "navier_stokes_prevalence"
+  location: https://github.com/david44hello/paper_prevalent_3d_navier_stokes_nonuniqueness
+  relationship: builds-on
+  note: >-
+    The Lean library of this paper is a dependency, at the commit named below. Its tools for the
+    heat equation, the pressure and compactness are used.
+- title: "Kolmogorov extension theorem in Lean 4"
+  authors: [Rémy Degenne, Peter Pfaffelhuber]
+  id: "kolmogorov_extension4"
+  location: https://github.com/RemyDegenne/kolmogorov_extension4
+  relationship: builds-on
+  note: >-
+    Two files of NoFeller/Wiener are taken from this project, commit
+    c20f168ed693537c78111ffeabc2ab5f384e35d6, under the Apache License 2.0.
+prover:
+  name: Lean
+  version: v4.35.0
+dependencies:
+- name: mathlib
+  version: v4.35.0
+- name: navier_stokes_prevalence
+  version: 9f02ab3cff4570fb5bb34d81e16b9d30323d600d
+artifacts:
+  lean_root: .
+  lean_toolchain: lean-toolchain
+  lakefile: lakefile.toml
+  lake_manifest: lake-manifest.json
+  challenge_module: NoFellerChallenge
+  solution_module: NoFellerSolution
+  comparator_config: comparator.json
+  verification_script: scripts/check.sh
+  readme: README.md
+  reading_guide: WHAT_TO_READ.md
+  claim_map: CLAIM_MAP.tsv
+  axiom_probe: PrintAxioms.lean
+  frozen_manifest: FROZEN_STATEMENTS_SHA256SUMS
+summary:
+  title: >-
+    Discontinuity of every selection of solutions of the 3D stochastic Navier-Stokes equations below H^(1/2)
+  abstract: >-
+    Machine-checked proofs of the four assertions of Theorem 1.1 of the source paper. At a
+    prevalent set of data every selection of global suitable Leray-Hopf solutions of the
+    Navier-Stokes equations with Lipschitz noise is discontinuous in the sense of Feller, and a
+    continuum of mutually singular laws starts there. On dense sets the discontinuity holds for two
+    further classes of solutions: stopped-energy solutions and, for additive noise on the mean-zero
+    torus, Romito's heat-subtracted solutions. The proofs start from named results of the preprint of
+    Buckmaster, Coiculescu and Li, which are hypotheses.
+status:
+  completeness: complete
+  scope: >-
+    The four compared theorems state Theorem 1.1 and the existence of suitable solutions. The first
+    three have seven named results of one preprint, with two textbook facts named in AUDIT_NOTES.md, as
+    hypotheses. The fourth has none. The library also proves the continuation of the
+    background to every lifting radius, Propositions 2.1, 3.1 and 6.1, and the closure of suitable
+    solutions in law, which are not compared.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+  - method: agent
+    models: []
+    tool_setup: Written with the help of AI.
+fidelity:
+  divergences: >-
+    Lemma 4.1 and Proposition 5.1 are replaced by estimates in probability that serve the same
+    purpose. The closure of suitable solutions is stated in law for finitely many observations. For
+    Romito's class it is proved that it is contained in the class of stopped-energy solutions, where
+    the paper repeats the local argument. WHAT_TO_READ.md has the details.
+review:
+  status: agent-reviewed
+  reviewers: []
+  notes: >-
+    The statements were compared with the paper and with the sources of the hypotheses, and the
+    proofs were checked with Lean's kernel and lake comparator.
+alignment:
+  namespace: NoFeller
+  statements:
+  - source: "Theorem 1.1 (i) and (ii), with the sentence that no such selection is Feller, for R^3 and both conventions on the torus."
+    lean: NoFeller.prevalent_no_feller
+    module: NoFellerChallenge
+    status: proved
+  - source: "Theorem 1.1, last paragraph: the discontinuity on a dense set for stopped-energy solutions."
+    lean: NoFeller.stopped_dense
+    module: NoFellerChallenge
+    status: proved
+  - source: "Theorem 1.1, last paragraph: the discontinuity on a dense set for Romito's heat-subtracted additive class on the mean-zero torus."
+    lean: NoFeller.romito_dense
+    module: NoFellerChallenge
+    status: proved
+  - source: "Proposition 4.2, first sentence: global suitable solutions exist for every datum in H."
+    lean: NoFeller.suitable_exists
+    module: NoFellerChallenge
+    status: proved
