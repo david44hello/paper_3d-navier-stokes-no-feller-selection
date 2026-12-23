@@ -1,0 +1,17 @@
+{
+  "challenge_module": "NoFellerChallenge",
+  "solution_module": "NoFellerSolution",
+  "definition_names": [],
+  "theorem_names": [
+    "NoFeller.prevalent_no_feller",
+    "NoFeller.stopped_dense",
+    "NoFeller.romito_dense",
+    "NoFeller.suitable_exists"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

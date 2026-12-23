@@ -1,0 +1,19 @@
+paper_claim	paper_section	lean_declaration	scope_class	scope_notes	comparator
+Theorem 1.1 (i) and (ii), with "no such selection is Feller"	Section 1.1	NoFeller.prevalent_no_feller	PROVED GIVEN	Given the seven results of BCL (Train, TrainPressure, RawLift, FreeResponse, FreeEquation, FlatInverse, GrowingMode). On R^3 and on the torus with both conventions for the mean. One set and two sequences serve every diffusion.	yes
+Theorem 1.1, last paragraph, stopped-energy solutions	Section 1.1	NoFeller.stopped_dense	PROVED GIVEN	Given the seven results of BCL (Train, TrainPressure, RawLift, FreeResponse, FreeEquation, FlatInverse, GrowingMode). The Brownian motion is not part of these solutions, only the covariance of the noise.	yes
+Theorem 1.1, last paragraph, Romito's class	Section 1.1	NoFeller.romito_dense	PROVED GIVEN	Given the seven results of BCL (Train, TrainPressure, RawLift, FreeResponse, FreeEquation, FlatInverse, GrowingMode). Additive noise, mean-zero torus.	yes
+Proposition 4.2, first sentence	Section 4	NoFeller.suitable_exists	PROVED	For every datum in H. No outside result.	yes
+Proposition 4.2, closure	Section 4	NoFeller.suitable_closure	PROVED	In law, for finitely many observations at finitely many times. The joint realization in the paper is stronger.	no
+Section 2.1, the background for every radius	Section 2.1	NoFeller.exists_ray	PROVED GIVEN	Given the seven results of BCL (Train, TrainPressure, RawLift, FreeResponse, FreeEquation, FlatInverse, GrowingMode). The continuation in the radius is the paper's own step.	no
+Section 2.1, the uniform right inverse	Section 2.1	NoFeller.FlatInverse.curved_right_inverse	PROVED GIVEN	For the objects Train, FreeResponse and FlatInverse of BCL. For every d > 0, small loss exponents m and small nu, uniform in 0 < eps <= exp(-d/nu).	no
+Proposition 2.1, from the ray	Sections 2.2 and 2.3	NoFeller.exists_profile_of_ray	PROVED	For every ray of backgrounds as in exists_ray.	no
+Proposition 3.1	Section 3	NoFeller.prop_3_1	PROVED	For every profile as in Proposition 2.1. Stated for one fixed s at a time, and the family may depend on s. The pressure of the paper does not occur, because the equation is tested with divergence-free fields.	no
+Proposition 5.1, local case, with the removal of the noise	Section 5	NoFeller.local_estimate	PROVED	In probability, for all times at once, for suitable solutions, with the additional condition a < 1/8, which costs nothing.	no
+Proposition 6.1	Section 6	NoFeller.prop_6_1	PROVED	For a slightly larger class of smooth fields g.	no
+Proposition 5.1, global case, for Romito's class	Section 7	NoFeller.romito_estimate	PROVED	In probability, at each single time. Proved from Proposition 6.1.	no
+Romito's class is contained in the class of stopped-energy solutions		NoFeller.Rom.isStopped	PROVED	Added: for additive noise on the mean-zero torus. The paper does not use this inclusion. It applies the global case of Proposition 5.1.	no
+Separated approximations exclude the Feller property	Section 1.1	NoFeller.Selection.not_fellerAt	PROVED	For every class of weak solutions.	no
+Brownian motion exists (Wiener)		NoFeller.exists_brownian	PROVED	Added: the paper uses it without proof.	no
+Suitable solutions are stopped-energy solutions		NoFeller.MartSol.IsSuitable.isStopped	PROVED	Added: so the class of stopped-energy solutions is not empty.	no
+Selections of suitable solutions exist		NoFeller.exists_selection	PROVED	Added: so the statement that no selection is Feller is not empty.	no
+Selections of stopped-energy solutions exist		NoFeller.exists_selection_stopped	PROVED	Added, as above.	no
