@@ -1,0 +1,6 @@
+Copyright (C) Dave Goel 2026--now.
+
+lean/NoFeller/Wiener/RegularContent.lean and lean/NoFeller/Wiener/KolmogorovExtension.lean are taken, the second with
+changes, from kolmogorov_extension4 (https://github.com/RemyDegenne/kolmogorov_extension4), commit
+c20f168ed693537c78111ffeabc2ab5f384e35d6, Copyright (c) 2023 Rémy Degenne, authors Rémy Degenne and Peter Pfaffelhuber,
+Apache License 2.0.
